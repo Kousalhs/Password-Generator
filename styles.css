@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0F172A;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #F8FAFC;
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+}
+
+.container {
+    width: 550px;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+h1 span {
+    color: #A78BFA;
+}
+
+.subtitle {
+    margin-top: 15px;
+    color: #CBD5F5;
+    font-size: 18px;
+}
+
+button {
+    margin-top: 40px;
+    background-color: #8B5CF6;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+hr {
+    margin: 40px 0;
+    border: 1px solid #334155;
+}
+
+.password-container {
+    display: flex;
+    gap: 20px;
+}
+
+.password-box {
+    background-color: #334155;
+    color: #A78BFA;
+    flex: 1;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+    min-height: 40px;
+}
+
+.length-control {
+    margin-top: 25px;
+    color: #D5D4D8;
+}
+
+.length-control input {
+    margin-left: 10px;
+    width: 60px;
+    padding: 4px;
+    border-radius: 4px;
+    border: none;
+}
+
+.password-box:hover {
+    cursor: pointer;
+    background-color: #344a63;
+}
+
+#copy-notification {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    background-color: #334155;
+    color: #A78BFA;
+    padding: 10px 20px;
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    opacity: 0;
+    pointer-events: none;
+
+    transition: opacity 0.3s ease;
+}
+
+#copy-notification.show {
+    opacity: 1;
+
+}
+
+
